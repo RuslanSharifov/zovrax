@@ -37,7 +37,7 @@ public final class WarmthTracker {
     private static float findHeat(AbstractClientPlayerEntity player, World world) {
         BlockPos origin = player.getBlockPos();
         Vec3d look = player.getRotationVec(1.0F).normalize();
-        Vec3d body = player.getPos().add(0.0, player.getHeight() * 0.65, 0.0);
+        Vec3d body = new Vec3d(player.getX(), player.getY() + player.getHeight() * 0.65, player.getZ());
         double bestWarmth = 0.0;
         for (int x = -4; x <= 4; x++) for (int y = -4; y <= 4; y++) for (int z = -4; z <= 4; z++) {
             BlockPos pos = origin.add(x, y, z);
