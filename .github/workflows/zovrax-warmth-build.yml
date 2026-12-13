@@ -36,7 +36,7 @@ jobs:
           path: mods/zovrax-warmth/build/libs/*.jar
           if-no-files-found: error
       - name: Prepare release JAR branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !hashFiles('mods/zovrax-warmth/releases/zovrax-warmth-0.1.0.jar')
         working-directory: .
         run: |
           mkdir -p mods/zovrax-warmth/releases
