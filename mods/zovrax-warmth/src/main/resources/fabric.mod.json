@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "zovrax_warmth",
+  "version": "${version}",
+  "name": "Zovrax Warmth",
+  "description": "A subtle hand-warming animation near heat sources.",
+  "authors": ["ruslan"],
+  "contact": {
+    "homepage": "https://ruslansharifov.github.io/zovrax/",
+    "sources": "https://github.com/RuslanSharifov/zovrax"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["az.zovrax.warmth.WarmthClient"]
+  },
+  "mixins": ["zovrax-warmth.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

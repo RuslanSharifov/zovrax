@@ -1,0 +1,37 @@
+name: Zovrax Warmth build
+
+on:
+  pull_request:
+    paths:
+      - "mods/zovrax-warmth/**"
+      - ".github/workflows/zovrax-warmth-build.yml"
+  push:
+    branches: [main]
+    paths:
+      - "mods/zovrax-warmth/**"
+      - ".github/workflows/zovrax-warmth-build.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mods/zovrax-warmth
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Compile and package
+        run: gradle build
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zovrax-warmth-${{ github.sha }}
+          path: mods/zovrax-warmth/build/libs/*.jar
+          if-no-files-found: error

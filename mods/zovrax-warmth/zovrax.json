@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "slug": "zovrax-warmth",
+  "name": "Zovrax Warmth",
+  "category": "gameplay",
+  "status": "development",
+  "featured": false,
+  "accent": "orange",
+  "icon": "assets/icon.svg",
+  "summary": {
+    "en": "A subtle hand-warming animation when an empty-handed player faces a nearby heat source.",
+    "ru": "Ненавязчивая анимация согревания рук, когда игрок с пустыми руками подходит к источнику тепла.",
+    "fr": "Une animation discrète où le joueur réchauffe ses mains vides près d'une source de chaleur.",
+    "az": "Əli boş oyunçu yaxınlıqdakı istilik mənbəyinə tərəf dayananda əllərini isidirmiş kimi uzadır."
+  },
+  "tags": ["Immersion", "Animation", "Ambient", "Quality of Life"],
+  "minecraftVersions": ["1.21.10"],
+  "loaders": ["Fabric"],
+  "authors": ["ruslan"],
+  "updatedAt": "2026-12-13",
+  "license": "MIT",
+  "source": "https://github.com/RuslanSharifov/zovrax/tree/main/mods/zovrax-warmth",
+  "features": [
+    {"en": "Both hands reach toward the heat source only while the player is empty-handed and facing it.", "ru": "Обе руки тянутся к источнику тепла, только если руки игрока пусты и он смотрит на него.", "fr": "Les deux mains se tendent vers la chaleur uniquement si le joueur a les mains libres et lui fait face."},
+    {"en": "Campfires, lit furnaces, smokers, blast furnaces, lava, magma blocks, candles, torches and lanterns are recognized.", "ru": "Распознаются костры, работающие печи, коптильни, плавильные печи, лава, магма, свечи, факелы и фонари.", "fr": "Reconnaît les feux de camp, fours allumés, fumoirs, hauts-fourneaux, lave, magma, bougies, torches et lanternes."},
+    {"en": "Movement gently changes the arm pose so the gesture follows the player's sidestep instead of looking rigid.", "ru": "Движение слегка меняет положение рук, чтобы жест следовал за перемещением игрока.", "fr": "Les déplacements modifient légèrement la pose des bras pour rendre le geste naturel."},
+    {"en": "Per-source distances can be adjusted in config/zovrax-warmth.properties.", "ru": "Дистанцию для каждого источника можно настроить в config/zovrax-warmth.properties.", "fr": "La distance de chaque source se règle dans config/zovrax-warmth.properties."}
+  ],
+  "screenshots": [],
+  "releases": [],
+  "monetization": {"type": "free", "premiumUrl": null, "premiumLabel": "Get Premium"},
+  "seo": {
+    "title": "Zovrax Warmth — Minecraft Hand Warming Animation | Zovrax",
+    "description": "Bring Minecraft characters to life with natural hand-warming poses near campfires, furnaces, lava, candles and other heat sources.",
+    "keywords": ["Minecraft warmth animation", "Minecraft campfire animation", "Minecraft immersion mod", "Fabric 1.21.10"]
+  }
+}
