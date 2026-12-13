@@ -3,7 +3,7 @@
   "slug": "zovrax-warmth",
   "name": "Zovrax Warmth",
   "category": "gameplay",
-  "status": "development",
+  "status": "released",
   "featured": false,
   "accent": "orange",
   "icon": "assets/icon.svg",
@@ -13,25 +13,91 @@
     "fr": "Une animation discrète où le joueur réchauffe ses mains vides près d'une source de chaleur.",
     "az": "Əli boş oyunçu yaxınlıqdakı istilik mənbəyinə tərəf dayananda əllərini isidirmiş kimi uzadır."
   },
-  "tags": ["Immersion", "Animation", "Ambient", "Quality of Life"],
-  "minecraftVersions": ["1.21.10"],
-  "loaders": ["Fabric"],
-  "authors": ["ruslan"],
+  "tags": [
+    "Immersion",
+    "Animation",
+    "Ambient",
+    "Quality of Life"
+  ],
+  "minecraftVersions": [
+    "1.21.10"
+  ],
+  "loaders": [
+    "Fabric"
+  ],
+  "authors": [
+    "ruslan"
+  ],
   "updatedAt": "2026-12-13",
   "license": "MIT",
   "source": "https://github.com/RuslanSharifov/zovrax/tree/main/mods/zovrax-warmth",
   "features": [
-    {"en": "Both hands reach toward the heat source only while the player is empty-handed and facing it.", "ru": "Обе руки тянутся к источнику тепла, только если руки игрока пусты и он смотрит на него.", "fr": "Les deux mains se tendent vers la chaleur uniquement si le joueur a les mains libres et lui fait face."},
-    {"en": "Campfires, lit furnaces, smokers, blast furnaces, lava, magma blocks, candles, torches and lanterns are recognized.", "ru": "Распознаются костры, работающие печи, коптильни, плавильные печи, лава, магма, свечи, факелы и фонари.", "fr": "Reconnaît les feux de camp, fours allumés, fumoirs, hauts-fourneaux, lave, magma, bougies, torches et lanternes."},
-    {"en": "Movement gently changes the arm pose so the gesture follows the player's sidestep instead of looking rigid.", "ru": "Движение слегка меняет положение рук, чтобы жест следовал за перемещением игрока.", "fr": "Les déplacements modifient légèrement la pose des bras pour rendre le geste naturel."},
-    {"en": "Per-source distances can be adjusted in config/zovrax-warmth.properties.", "ru": "Дистанцию для каждого источника можно настроить в config/zovrax-warmth.properties.", "fr": "La distance de chaque source se règle dans config/zovrax-warmth.properties."}
+    {
+      "en": "Both hands reach toward the heat source only while the player is empty-handed and facing it.",
+      "ru": "Обе руки тянутся к источнику тепла, только если руки игрока пусты и он смотрит на него.",
+      "fr": "Les deux mains se tendent vers la chaleur uniquement si le joueur a les mains libres et lui fait face."
+    },
+    {
+      "en": "Campfires, lit furnaces, smokers, blast furnaces, lava, magma blocks, candles, torches and lanterns are recognized.",
+      "ru": "Распознаются костры, работающие печи, коптильни, плавильные печи, лава, магма, свечи, факелы и фонари.",
+      "fr": "Reconnaît les feux de camp, fours allumés, fumoirs, hauts-fourneaux, lave, magma, bougies, torches et lanternes."
+    },
+    {
+      "en": "Movement gently changes the arm pose so the gesture follows the player's sidestep instead of looking rigid.",
+      "ru": "Движение слегка меняет положение рук, чтобы жест следовал за перемещением игрока.",
+      "fr": "Les déplacements modifient légèrement la pose des bras pour rendre le geste naturel."
+    },
+    {
+      "en": "Per-source distances can be adjusted in config/zovrax-warmth.properties.",
+      "ru": "Дистанцию для каждого источника можно настроить в config/zovrax-warmth.properties.",
+      "fr": "La distance de chaque source se règle dans config/zovrax-warmth.properties."
+    }
   ],
   "screenshots": [],
-  "releases": [],
-  "monetization": {"type": "free", "premiumUrl": null, "premiumLabel": "Get Premium"},
+  "releases": [
+    {
+      "version": "0.1.0",
+      "releasedAt": "2026-12-13",
+      "prerelease": true,
+      "minecraftVersions": [
+        "1.21.10"
+      ],
+      "loaders": [
+        "Fabric"
+      ],
+      "downloads": [
+        {
+          "file": "releases/zovrax-warmth-0.1.0.jar",
+          "label": "Fabric 1.21.10 · Beta 0.1.0",
+          "minecraftVersions": [
+            "1.21.10"
+          ],
+          "loaders": [
+            "Fabric"
+          ]
+        }
+      ],
+      "changelog": {
+        "en": "First beta release. Adds a client-side hand-warming pose near nearby heat sources when both hands are empty and the player faces the source. Includes configurable detection ranges and subtle movement-responsive arm motion. Java 21 CI build and Fabric metadata validation passed; in-game gameplay testing has not yet been performed.",
+        "ru": "Первая бета-версия. Добавляет клиентскую анимацию согревания рук рядом с источниками тепла, если обе руки свободны и игрок смотрит на источник. Дистанции обнаружения настраиваются, положение рук слегка реагирует на движение. Сборка CI на Java 21 и проверка метаданных Fabric прошли успешно; тестирование в игре ещё не проводилось.",
+        "fr": "Première version bêta. Ajoute une pose client de réchauffement des mains près des sources de chaleur lorsque les deux mains sont libres et que le joueur regarde la source. Les distances sont configurables et les bras réagissent légèrement aux déplacements. Compilation CI Java 21 et validation des métadonnées Fabric réussies ; les tests en jeu restent à effectuer.",
+        "az": "İlk beta buraxılışı. Hər iki əli boş olan oyunçu istilik mənbəyinə baxaraq yaxınlaşdıqda əllərini isidirmiş kimi uzadan client-side animasiya əlavə edir. Mənbələr üçün məsafələr ayrıca tənzimlənir və qol hərəkətləri oyunçunun yan hərəkətinə yüngül reaksiya verir. Java 21 CI build və Fabric metadata yoxlaması uğurludur; oyundaxili test hələ aparılmayıb."
+      }
+    }
+  ],
+  "monetization": {
+    "type": "free",
+    "premiumUrl": null,
+    "premiumLabel": "Get Premium"
+  },
   "seo": {
     "title": "Zovrax Warmth — Minecraft Hand Warming Animation | Zovrax",
     "description": "Bring Minecraft characters to life with natural hand-warming poses near campfires, furnaces, lava, candles and other heat sources.",
-    "keywords": ["Minecraft warmth animation", "Minecraft campfire animation", "Minecraft immersion mod", "Fabric 1.21.10"]
+    "keywords": [
+      "Minecraft warmth animation",
+      "Minecraft campfire animation",
+      "Minecraft immersion mod",
+      "Fabric 1.21.10"
+    ]
   }
 }
