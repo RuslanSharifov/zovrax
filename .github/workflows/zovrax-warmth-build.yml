@@ -12,7 +12,7 @@ on:
       - ".github/workflows/zovrax-warmth-build.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -35,3 +35,18 @@ jobs:
           name: zovrax-warmth-${{ github.sha }}
           path: mods/zovrax-warmth/build/libs/*.jar
           if-no-files-found: error
+      - name: Commit release JAR to repository
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        working-directory: .
+        run: |
+          mkdir -p mods/zovrax-warmth/releases
+          cp mods/zovrax-warmth/build/libs/zovrax-warmth-0.1.0.jar mods/zovrax-warmth/releases/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mods/zovrax-warmth/releases/zovrax-warmth-0.1.0.jar
+          if git diff --cached --quiet; then
+            echo "Release JAR is already up to date."
+          else
+            git commit -m "Add Zovrax Warmth 0.1.0 release JAR"
+            git push
+          fi
